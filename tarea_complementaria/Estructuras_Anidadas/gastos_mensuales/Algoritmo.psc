@@ -1,4 +1,4 @@
-Algoritmo US_AN_015
+Algoritmo codigo
     // Resumen: Registrar varios gastos por mes y verificar si se supera el presupuesto.
     // Las variables se declaran según el tipo de dato que procesa el ejercicio.
     Definir meses, i Como Entero
