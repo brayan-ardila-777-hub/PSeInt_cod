@@ -1,4 +1,4 @@
-Algoritmo US_AN_020
+Algoritmo codigo
     // Resumen: Registrar clientes y productos, aplicar descuentos y calcular el total general.
     // Las variables se declaran según el tipo de dato que procesa el ejercicio.
     Definir clientes, i, cantidad, j, estudiante Como Entero
