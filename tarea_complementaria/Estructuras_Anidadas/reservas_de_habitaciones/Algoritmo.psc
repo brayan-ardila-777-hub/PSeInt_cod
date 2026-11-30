@@ -1,4 +1,4 @@
-Algoritmo US_AN_013
+Algoritmo codigo
     // Resumen: Registrar varias reservas y calcular el precio según tipo y noches.
     // Las variables se declaran según el tipo de dato que procesa el ejercicio.
     Definir clientes, i, tipo, noches Como Entero
