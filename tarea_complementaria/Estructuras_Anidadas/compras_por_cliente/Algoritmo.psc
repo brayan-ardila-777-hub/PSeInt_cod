@@ -1,4 +1,4 @@
-Algoritmo algoritmo
+Algoritmo codigo
     // Resumen: Registrar varios productos por cliente, calcular factura y aplicar descuento por monto.
     // Las variables se declaran según el tipo de dato que procesa el ejercicio.
     Definir clientes, i, cantidad, j Como Entero
