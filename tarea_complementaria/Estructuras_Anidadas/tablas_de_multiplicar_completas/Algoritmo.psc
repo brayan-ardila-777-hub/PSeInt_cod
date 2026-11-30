@@ -1,4 +1,4 @@
-Algoritmo US_AN_001
+Algoritmo codigo
     // Resumen: Usar dos ciclos Para, uno externo para cada tabla y otro interno para los multiplicadores.
     // Las variables se declaran según el tipo de dato que procesa el ejercicio.
     Definir tabla, i, limite Como Entero
