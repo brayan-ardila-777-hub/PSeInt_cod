@@ -1,4 +1,4 @@
-Algoritmo US_AN_019
+Algoritmo codigo
     // Resumen: Registrar notas de varios estudiantes en varias asignaturas y calcular resultados.
     // Las variables se declaran según el tipo de dato que procesa el ejercicio.
     Definir estudiantes, asignaturas, i, j, aprobadas Como Entero
