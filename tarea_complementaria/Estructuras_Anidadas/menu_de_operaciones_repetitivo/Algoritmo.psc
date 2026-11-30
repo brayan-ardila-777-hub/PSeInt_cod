@@ -1,4 +1,4 @@
-Algoritmo US_AN_007
+Algoritmo codigo
     // Resumen: Repetir un menú y usar Segun para ejecutar la operación elegida.
     // Las variables se declaran según el tipo de dato que procesa el ejercicio.
     Definir opcion Como Entero
