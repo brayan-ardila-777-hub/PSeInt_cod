@@ -1,4 +1,4 @@
-Algoritmo US_AN_016
+Algoritmo codigo
     // Resumen: Registrar productos por cliente y calcular una factura con descuento e impuesto.
     // Las variables se declaran según el tipo de dato que procesa el ejercicio.
     Definir clientes, i, j, productos Como Entero
