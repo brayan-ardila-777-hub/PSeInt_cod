@@ -1,4 +1,4 @@
-Algoritmo US_AN_018
+Algoritmo codigo
     // Resumen: Registrar varias ventas por vendedor y verificar el cumplimiento de una meta.
     // Las variables se declaran según el tipo de dato que procesa el ejercicio.
     Definir vendedores, i, j, cantidad_ventas Como Entero
