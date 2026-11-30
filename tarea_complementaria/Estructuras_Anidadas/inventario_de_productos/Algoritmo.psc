@@ -1,4 +1,4 @@
-Algoritmo US_AN_006
+Algoritmo codigo
     // Resumen: Registrar productos y avisar si las existencias están por debajo del mínimo.
     // Las variables se declaran según el tipo de dato que procesa el ejercicio.
     Definir n, i, existencias Como Entero
