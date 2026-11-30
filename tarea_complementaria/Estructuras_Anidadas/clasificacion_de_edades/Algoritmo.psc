@@ -1,4 +1,4 @@
-Algoritmo algoritmo
+Algoritmo codigo
     // Resumen: Leer varias edades y contar niños, adolescentes, adultos y adultos mayores.
     // Las variables se declaran según el tipo de dato que procesa el ejercicio.
     Definir n, i, edad Como Entero
