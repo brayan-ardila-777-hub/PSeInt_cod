@@ -1,4 +1,4 @@
-Algoritmo US_AN_005
+Algoritmo codigo
     // Resumen: Registrar ventas por vendedor y determinar si alcanza una meta.
     // Las variables se declaran según el tipo de dato que procesa el ejercicio.
     Definir vendedores, i, j, cantidad_ventas Como Entero
