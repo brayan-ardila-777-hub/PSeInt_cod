@@ -1,4 +1,4 @@
-Algoritmo US_AN_011
+Algoritmo codigo
     // Resumen: Registrar producción de varias jornadas y comprobar una meta diaria.
     // Las variables se declaran según el tipo de dato que procesa el ejercicio.
     Definir jornadas, i, unidades, meta, total Como Entero
