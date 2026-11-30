@@ -1,4 +1,4 @@
-Algoritmo US_AN_017
+Algoritmo codigo
     // Resumen: Registrar respuestas y contar categorías de satisfacción.
     // Las variables se declaran según el tipo de dato que procesa el ejercicio.
     Definir n, i, opcion Como Entero
