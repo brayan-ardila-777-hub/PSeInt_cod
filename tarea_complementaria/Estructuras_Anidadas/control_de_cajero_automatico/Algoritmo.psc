@@ -1,4 +1,4 @@
-Algoritmo US_AN_008
+Algoritmo algoritmo
     // Resumen: Usar Repetir y Segun para operar; Si valida depósitos y retiros.
     // Las variables se declaran según el tipo de dato que procesa el ejercicio.
     Definir saldo, valor Como Real
