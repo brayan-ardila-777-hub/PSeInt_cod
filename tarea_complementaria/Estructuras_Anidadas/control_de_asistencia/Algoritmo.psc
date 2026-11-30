@@ -1,4 +1,4 @@
-Algoritmo algoritmo
+Algoritmo codigo
     // Resumen: Registrar la asistencia de cada estudiante y contar presentes y ausentes.
     // Las variables se declaran según el tipo de dato que procesa el ejercicio.
     Definir n, i, presentes, ausentes Como Entero
