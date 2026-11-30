@@ -1,4 +1,4 @@
-Algoritmo US_AN_009
+Algoritmo algoritmo_1
     // Resumen: Controlar intentos con Mientras y dar pistas mediante Si.
     // Las variables se declaran según el tipo de dato que procesa el ejercicio.
     Definir secreto, intento, maximo, contador Como Entero
