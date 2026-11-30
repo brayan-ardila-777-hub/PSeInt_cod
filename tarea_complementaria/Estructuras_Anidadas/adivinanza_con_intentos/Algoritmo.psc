@@ -1,4 +1,4 @@
-Algoritmo algoritmo_1
+Algoritmo algoritmo
     // Resumen: Controlar intentos con Mientras y dar pistas mediante Si.
     // Las variables se declaran según el tipo de dato que procesa el ejercicio.
     Definir secreto, intento, maximo, contador Como Entero
