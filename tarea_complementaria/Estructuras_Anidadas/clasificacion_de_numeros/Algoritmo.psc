@@ -1,4 +1,4 @@
-Algoritmo algoritmo
+Algoritmo codigo
     // Resumen: Leer N números y clasificar cada uno como positivo, negativo o cero.
     // Las variables se declaran según el tipo de dato que procesa el ejercicio.
     Definir n, i, numero, positivos, negativos, ceros Como Entero
