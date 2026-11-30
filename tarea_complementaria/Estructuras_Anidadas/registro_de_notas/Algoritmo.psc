@@ -1,4 +1,4 @@
-Algoritmo US_AN_004
+Algoritmo codigo
     // Resumen: Registrar tres notas por estudiante, calcular promedio y determinar aprobación.
     // Las variables se declaran según el tipo de dato que procesa el ejercicio.
     Definir n, i, j Como Entero
