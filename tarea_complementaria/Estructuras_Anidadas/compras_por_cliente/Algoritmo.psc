@@ -1,4 +1,4 @@
-Algoritmo US_AN_010
+Algoritmo algoritmo
     // Resumen: Registrar varios productos por cliente, calcular factura y aplicar descuento por monto.
     // Las variables se declaran según el tipo de dato que procesa el ejercicio.
     Definir clientes, i, cantidad, j Como Entero
