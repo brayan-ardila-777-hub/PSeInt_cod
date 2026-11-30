@@ -1,4 +1,4 @@
-Algoritmo US_AN_014
+Algoritmo codigo
     // Resumen: Registrar cinco notas por estudiante y contar las asignaturas aprobadas.
     // Las variables se declaran según el tipo de dato que procesa el ejercicio.
     Definir estudiantes, i, j, aprobadas Como Entero
